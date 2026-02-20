@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seu Novo Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <h1>Marca<span>Web</span></h1>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <p class="tag">Rápido • Moderno • Responsivo</p>
+      <h2>Seu site profissional começa aqui.</h2>
+      <p>
+        Uma base pronta para você apresentar seu negócio na internet com uma
+        aparência elegante em desktop e celular.
+      </p>
+      <a class="btn" href="#contato">Quero começar</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" class="section">
+      <h3>Sobre o projeto</h3>
+      <p>
+        Este modelo foi criado para ser simples de editar: troque textos,
+        cores e imagens e tenha uma página inicial funcional em minutos.
+      </p>
+    </section>
+
+    <section id="servicos" class="section cards">
+      <article class="card">
+        <h4>Design moderno</h4>
+        <p>Layout limpo com foco em leitura e conversão.</p>
+      </article>
+      <article class="card">
+        <h4>Performance</h4>
+        <p>Estrutura leve para carregamento rápido.</p>
+      </article>
+      <article class="card">
+        <h4>Responsividade</h4>
+        <p>Experiência adaptada para celulares, tablets e computadores.</p>
+      </article>
+    </section>
+
+    <section id="contato" class="section contact">
+      <h3>Vamos conversar?</h3>
+      <form>
+        <label for="nome">Nome</label>
+        <input id="nome" type="text" placeholder="Seu nome" required />
+
+        <label for="email">E-mail</label>
+        <input id="email" type="email" placeholder="voce@email.com" required />
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" rows="4" placeholder="Como posso ajudar?"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> MarcaWeb. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
