@@ -1,78 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Seu Novo Site</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>i9UFPR — Ecossistema de Inovação</title>
+  <meta name="description" content="Portal institucional do i9UFPR com extensão, pesquisa, eventos e formação de talentos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
-    <nav class="nav">
-      <h1>Marca<span>Web</span></h1>
-      <ul>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-
-    <div class="hero-content">
-      <p class="tag">Rápido • Moderno • Responsivo</p>
-      <h2>Seu site profissional começa aqui.</h2>
-      <p>
-        Uma base pronta para você apresentar seu negócio na internet com uma
-        aparência elegante em desktop e celular.
-      </p>
-      <a class="btn" href="#contato">Quero começar</a>
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+  <header class="header">
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo">i9</span>
+        <div>
+          <strong>i9UFPR</strong>
+          <small>Ecossistema de Inovação</small>
+        </div>
+      </div>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav">
+        <a href="#/home">Início</a>
+        <a href="#/sobre">Sobre</a>
+        <a href="#/npdeas">NPDEAS</a>
+        <a href="#/programas">Programas</a>
+        <a href="#/eventos">Eventos</a>
+        <a href="#/pesquisa">Pesquisa</a>
+        <a href="#/contato">Contato</a>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <section id="sobre" class="section">
-      <h3>Sobre o projeto</h3>
+  <main id="main" class="container">
+    <section class="hero">
+      <p class="eyebrow">Inovação, extensão, pesquisa e impacto</p>
+      <h1>Plataforma i9UFPR para formação de talentos e desenvolvimento de soluções.</h1>
       <p>
-        Este modelo foi criado para ser simples de editar: troque textos,
-        cores e imagens e tenha uma página inicial funcional em minutos.
+        Um hub universitário que conecta estudantes, pesquisadores, empresas e sociedade por meio de
+        programas de aceleração, eventos e projetos aplicados.
       </p>
+      <div class="actions">
+        <a class="btn primary" href="#/programas">Ver programas</a>
+        <a class="btn" href="#/eventos">Ver eventos</a>
+      </div>
     </section>
 
-    <section id="servicos" class="section cards">
-      <article class="card">
-        <h4>Design moderno</h4>
-        <p>Layout limpo com foco em leitura e conversão.</p>
-      </article>
-      <article class="card">
-        <h4>Performance</h4>
-        <p>Estrutura leve para carregamento rápido.</p>
-      </article>
-      <article class="card">
-        <h4>Responsividade</h4>
-        <p>Experiência adaptada para celulares, tablets e computadores.</p>
-      </article>
-    </section>
-
-    <section id="contato" class="section contact">
-      <h3>Vamos conversar?</h3>
-      <form>
-        <label for="nome">Nome</label>
-        <input id="nome" type="text" placeholder="Seu nome" required />
-
-        <label for="email">E-mail</label>
-        <input id="email" type="email" placeholder="voce@email.com" required />
-
-        <label for="mensagem">Mensagem</label>
-        <textarea id="mensagem" rows="4" placeholder="Como posso ajudar?"></textarea>
-
-        <button type="submit">Enviar</button>
-      </form>
-    </section>
+    <section id="content" class="content" aria-live="polite"></section>
   </main>
 
-  <footer>
-    <p>© <span id="year"></span> MarcaWeb. Todos os direitos reservados.</p>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>i9UFPR</h3>
+        <p>Ecossistema de inovação vinculado à UFPR, com iniciativas contínuas desde 2008 em empreendedorismo, ciência aplicada e formação de talentos.</p>
+      </div>
+      <div>
+        <h3>Áreas</h3>
+        <ul>
+          <li>Iniciativa Startup Experience</li>
+          <li>Aceleradora de Talentos</li>
+          <li>Tecnologia em Pauta</li>
+          <li>Ciência para Todos</li>
+          <li>Talento sem Fronteiras</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <p>LinkedIn institucional e canais UFPR.</p>
+        <p>© <span id="year"></span> i9UFPR</p>
+      </div>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
